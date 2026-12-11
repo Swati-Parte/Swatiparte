@@ -28,3 +28,4 @@ Featured Projects
 
 Connect With Me
 - Email: swatiparte557@gmail.com
+- Linkedin : https://www.linkedin.com/in/swati-p-4131263b1
