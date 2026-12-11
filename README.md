@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="Swati Parte - Aspiring AI/ML Engineer">
+</p>
 Hi, I'm Swati Parte!
 
 ### Aspiring AI/ML Engineer | CSE AIML Student
